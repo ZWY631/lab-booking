@@ -1,0 +1,31 @@
+digraph G {
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", nodesep="0.25", ranksep="0.55"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [color="#444444", arrowhead=none];
+  SYS [label="实验室设备预约与耗材管理系统", fillcolor="#dfe9f7"];
+  M1 [label="系统管理模块", fillcolor="#eaf1fb"];
+  M2 [label="设备管理模块", fillcolor="#eaf1fb"];
+  M3 [label="预约管理模块", fillcolor="#eaf1fb"];
+  M4 [label="使用登记模块", fillcolor="#eaf1fb"];
+  M5 [label="耗材管理模块", fillcolor="#eaf1fb"];
+  M6 [label="统计分析模块", fillcolor="#eaf1fb"];
+  SYS -> M1; SYS -> M2; SYS -> M3; SYS -> M4; SYS -> M5; SYS -> M6;
+  M11 [label="登录/退出"]; M12 [label="修改密码"]; M13 [label="用户管理"]; M14 [label="权限校验"];
+  M1 -> M11; M1 -> M12; M1 -> M13; M1 -> M14;
+  M11 -> M12 -> M13 -> M14 [style=invis];
+  M21 [label="设备信息维护"]; M22 [label="设备状态管理"]; M23 [label="设备查询与\n占用时段查看"];
+  M2 -> M21; M2 -> M22; M2 -> M23;
+  M21 -> M22 -> M23 [style=invis];
+  M31 [label="预约申请"]; M32 [label="时段冲突检测"]; M33 [label="我的预约与取消"]; M34 [label="预约审核"]; M35 [label="全部预约查询与\n管理员取消"];
+  M3 -> M31; M3 -> M32; M3 -> M33; M3 -> M34; M3 -> M35;
+  M31 -> M32 -> M33 -> M34 -> M35 [style=invis];
+  M41 [label="开始使用登记"]; M42 [label="结束使用登记"]; M43 [label="爽约登记"]; M44 [label="使用记录查询"];
+  M4 -> M41; M4 -> M42; M4 -> M43; M4 -> M44;
+  M41 -> M42 -> M43 -> M44 [style=invis];
+  M51 [label="耗材信息维护"]; M52 [label="耗材入库"]; M53 [label="耗材出库"]; M54 [label="出入库冲销"]; M55 [label="出入库流水查询"]; M56 [label="库存预警"];
+  M5 -> M51; M5 -> M52; M5 -> M53; M5 -> M54; M5 -> M55; M5 -> M56;
+  M51 -> M52 -> M53 -> M54 -> M55 -> M56 [style=invis];
+  M61 [label="设备利用率统计"]; M62 [label="耗材消耗统计"];
+  M6 -> M61; M6 -> M62;
+  M61 -> M62 [style=invis];
+}

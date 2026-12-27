@@ -1,0 +1,84 @@
+毕业设计选题材料
+
+  -------------- --------------------------------------------------------
+  课题名称       基于Spring
+                 Boot与Vue的实验室设备预约与耗材管理系统设计与实现
+
+  专业方向       软件工程（数据库方向）
+
+  开发环境       Windows 10/11、IntelliJ IDEA、MySQL 8.0、Navicat
+
+  技术路线       Spring Boot 3 + Vue 3 + MySQL 8，B/S 前后端分离架构
+  -------------- --------------------------------------------------------
+
+  一、课题简述
+
+本课题针对高校实验室设备预约依赖人工登记、时段冲突和耗材库存不清等问题，设计并实现一个基于Spring
+Boot与Vue的实验室设备预约与耗材管理系统。系统采用B/S架构和MySQL数据库，面向学生、教师和实验室管理员，提供设备信息维护、预约申请、时段冲突检测、审核、使用登记、耗材入库出库和库存预警等功能。课题重点开展预约业务的数据建模、事务控制和权限管理，保证同一设备在相同时段不被重复预约，并提供设备利用率与耗材消耗统计。系统全程在Windows环境下开发和测试，不涉及硬件改造。
+
+  二、预期目标
+
+1.
+需求分析：调研实验室设备预约与耗材管理流程，梳理学生、教师和管理员三类角色的业务需求，完成系统总体设计。
+
+2.
+数据库与约束设计：建立设备、预约时段、使用记录、耗材、出入库等数据表，明确预约冲突约束和库存变更规则。
+
+3.
+系统实现与测试：完成系统开发与测试，实现预约申请、冲突检测、审核、使用登记、耗材出入库和库存预警等功能。
+
+4.
+论文与文档：撰写毕业论文，整理源代码、数据库脚本、测试用例和部署说明。
+
+  三、参考资料 （共15篇，2024年以来12篇）
+
+[1] 凌振芳. 基于智能贪心算法的实验室设备预约方法[J]. 长江信息通信, 2023,
+36(4): 71-73+77.
+
+[2] 刘淑萍. 基于高职学生创新能力培养的开放实验室信息化管理研究[J].
+产业与科技论坛, 2024, 23(24): 254-256.
+
+[3] 宋星宇, 王深造. 计算机实验室管理系统的研究与设计[J]. 信息记录材料,
+2025, 26(7): 65-68.
+
+[4] 屈云飞. 实验室信息化管理建设的探索与实践[J]. 现代工程项目管理, 2024,
+3(7): 73-75.
+
+[5] ABIONA A A, BADMUS L A, GANIYU M, et al. Design and implementation
+of a web-based laboratory management system for efficient resource
+tracking[J]. Asian Journal of Electrical Sciences, 2024, 13(2): 19-24.
+
+[6] MACHADO T C, DANTAS M S. Digital transformation of academic
+management: weblab, a restful system for automated laboratory
+reservation in the public sector[J]. Observatório de la Economía
+Latinoamericana, 2025, 23(11): e12369.
+
+[7] BERMUDEZ L C, SALIMBANGON J, BASABE N A, et al. AI-enabled
+optimization of University of Cebu computer laboratories: a sit-in
+reservation and monitoring system for enhanced resource management[J].
+Journal of Computer Science and Technology Studies, 2024, 6(5): 201-206.
+
+[8] GIL-VERA R, LÁZARO GALILEA J L, GARDEL A, et al. A flexible
+framework for the deployment of STEM real remote laboratories in digital
+electronics and control systems[J]. IEEE Access, 2024, 12: 14563-14579.
+
+[9] 王珊, 杜小勇, 陈红. 数据库系统概论: 第6版[M]. 北京: 高等教育出版社,
+2023.
+
+[10] 张海藩, 牟永敏. 软件工程导论: 第6版[M]. 北京: 清华大学出版社, 2013.
+
+[11] 夏正勇, 陈谦民, 习海旭, 等.
+基于SpringBoot的移动图书馆的系统设计与实现[J]. 现代信息科技, 2024,
+8(19): 80-85+90.
+
+[12] 黄苗苗. 基于Vue和Node.js的作业管理系统的设计与实现[J].
+现代信息科技, 2024, 8(22): 102-105+110.
+
+[13] SPRING TEAM. Spring Boot reference documentation: 3.4.x[EB/OL].
+(2025). https://docs.spring.io/spring-boot/.
+
+[14] VUE.JS TEAM. Vue.js 3 documentation[EB/OL]. (2025).
+https://cn.vuejs.org/guide/.
+
+[15] ORACLE. MySQL 8.0 reference manual[EB/OL]. (2025).
+https://dev.mysql.com/doc/refman/8.0/en/.

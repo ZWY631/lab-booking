@@ -1,0 +1,25 @@
+digraph G {
+
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.5"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, color="#444444"];
+
+  rankdir=LR;
+  node [shape=box];
+  start [label="", shape=circle, width=0.2, fillcolor="black", style=filled];
+  P [label="待审核"];
+  OK [label="已通过"];
+  RJ [label="已驳回"];
+  CX [label="已取消"];
+  US [label="使用中"];
+  DN [label="已完成"];
+  NS [label="爽约"];
+  start -> P [label="学生/教师提交预约\n（冲突检测通过）"];
+  P -> OK [label="管理员审核通过"];
+  P -> RJ [label="管理员驳回 /\n逾期未审核"];
+  P -> CX [label="申请人取消 /\n管理员取消"];
+  OK -> CX [label="开始使用前\n申请人取消 / 管理员取消"];
+  OK -> US [label="管理员登记开始使用"];
+  OK -> NS [label="超过开始时刻30分钟未登记开始，\n管理员登记爽约"];
+  US -> DN [label="管理员登记结束使用"];
+}

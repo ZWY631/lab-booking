@@ -1,0 +1,63 @@
+digraph G {
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", ranksep="1.1", nodesep="0.25"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, color="#444444", arrowhead=none];
+  S [label="学生", shape=ellipse, fillcolor="#fff4e0"];
+  T [label="教师", shape=ellipse, fillcolor="#fff4e0"];
+  A [label="实验室管理员", shape=ellipse, fillcolor="#fff4e0"];
+  subgraph cluster_sys {
+    label="实验室设备预约与耗材管理系统"; fontsize=14; color="#888888"; style="rounded";
+    subgraph cluster_common {
+      label="公共用例"; fontsize=12; color="#bbbbbb"; style="rounded";
+      UC01 [label="UC01 登录/退出"];
+      UC02 [label="UC02 修改本人密码"];
+      UC03 [label="UC03 查看设备与占用时段"];
+      UC08 [label="UC08 查看耗材目录与库存"];
+      UC01 -> UC02 -> UC03 -> UC08 [style=invis];
+    }
+    subgraph cluster_app {
+      label="申请人（学生、教师）用例"; fontsize=12; color="#bbbbbb"; style="rounded";
+      UC04 [label="UC04 提交预约申请"];
+      UC05 [label="UC05 查看本人预约"];
+      UC06 [label="UC06 取消本人预约"];
+      UC07 [label="UC07 查看本人使用记录"];
+      UC22 [label="时段冲突检测", fillcolor="#e8f3e8"];
+      UC04 -> UC05 -> UC06 -> UC07 [style=invis];
+      UC04 -> UC22 [style=dashed, label="«include»", arrowhead=open, constraint=false];
+    }
+    subgraph cluster_stat {
+      label="统计"; fontsize=12; color="#bbbbbb"; style="rounded";
+      UC09 [label="UC09 查看统计"];
+    }
+    subgraph cluster_adm {
+      label="实验室管理员用例"; fontsize=12; color="#bbbbbb"; style="rounded";
+      UC10 [label="UC10 设备信息维护"];
+      UC11 [label="UC11 查询全部预约"];
+      UC12 [label="UC12 审核预约"];
+      UC13 [label="UC13 管理员取消预约"];
+      UC14 [label="UC14 使用登记"];
+      UC15 [label="UC15 登记爽约"];
+      UC16 [label="UC16 耗材信息维护"];
+      UC17 [label="UC17 耗材入库"];
+      UC18 [label="UC18 耗材出库"];
+      UC19 [label="UC19 出入库冲销"];
+      UC20 [label="UC20 查看与处理库存预警"];
+      UC21 [label="UC21 用户管理"];
+      UC10 -> UC11 -> UC12 -> UC13 -> UC14 -> UC15 [style=invis];
+      UC16 -> UC17 -> UC18 -> UC19 -> UC20 -> UC21 [style=invis];
+      UC12 -> UC22 [style=dashed, label="«include»", arrowhead=open, constraint=false];
+    }
+    UC08 -> UC04 [style=invis];
+    UC07 -> UC09 [style=invis];
+    UC09 -> UC10 [style=invis];
+    UC09 -> UC16 [style=invis];
+  }
+  S -> UC01; S -> UC02; S -> UC03; S -> UC08;
+  S -> UC04; S -> UC05; S -> UC06; S -> UC07;
+  T -> UC01; T -> UC02; T -> UC03; T -> UC08;
+  T -> UC04; T -> UC05; T -> UC06; T -> UC07; T -> UC09;
+  A -> UC01; A -> UC02; A -> UC03; A -> UC08; A -> UC09;
+  A -> UC10; A -> UC11; A -> UC12; A -> UC13; A -> UC14; A -> UC15;
+  A -> UC16; A -> UC17; A -> UC18; A -> UC19; A -> UC20; A -> UC21;
+  { rank=same; S; T; }
+}

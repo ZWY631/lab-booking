@@ -1,0 +1,23 @@
+digraph A {
+
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.2", rankdir=TB, nodesep="0.55", ranksep="0.85", splines=spline];
+  node [fontname="Noto Sans CJK SC", fontsize=26, shape=box, style="filled", fillcolor="#f7f9fc", color="#2f528f", penwidth=1.8, margin="0.28,0.16"];
+  edge [fontname="Noto Sans CJK SC", fontsize=22, color="#222222", dir=both, arrowsize=1.3];
+
+  department; laboratory; equipment;
+  sys_permission; sys_role; sys_role_permission; sys_user; reservation;
+
+  department -> laboratory [label="所属", arrowtail=teeodot, arrowhead=crowodot];
+  department -> sys_user [label="所属", arrowtail=teeodot, arrowhead=crowodot];
+  laboratory -> equipment [label="存放", arrowtail=teetee, arrowhead=crowodot];
+  sys_role -> sys_user [label="拥有角色", arrowtail=teetee, arrowhead=crowodot];
+  sys_role -> sys_role_permission [label="配置", arrowtail=teetee, arrowhead=crowodot];
+  sys_permission -> sys_role_permission [label="被授予", arrowtail=teetee, arrowhead=crowodot];
+  sys_user -> reservation [label="提交(学生/教师)", arrowtail=teetee, arrowhead=crowodot];
+  sys_user -> reservation [label="审核/取消/登记爽约", arrowtail=teeodot, arrowhead=crowodot];
+  equipment -> reservation [label="被预约", arrowtail=teetee, arrowhead=crowodot];
+
+  { rank=same; sys_permission; sys_role; department; }
+  { rank=same; sys_role_permission; sys_user; laboratory; }
+  { rank=same; reservation; equipment; }
+}

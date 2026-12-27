@@ -1,0 +1,41 @@
+digraph ER {
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.25", rankdir=LR, nodesep="0.45", ranksep="1.1", splines=true];
+  node [fontname="Noto Sans CJK SC", fontsize=22, shape=box, style="filled", fillcolor="#f7f9fc", color="#3b5b8c", penwidth=1.6, margin="0.22,0.14"];
+  edge [fontname="Noto Sans CJK SC", fontsize=18, color="#333333", dir=both, arrowsize=1.1];
+
+  department [label="department"];
+  sys_permission [label="sys_permission"];
+  sys_role [label="sys_role"];
+  sys_role_permission [label="sys_role_permission"];
+  sys_user [label="sys_user"];
+  laboratory [label="laboratory"];
+  equipment [label="equipment"];
+  reservation [label="reservation"];
+  reservation_status_log [label="reservation_status_log"];
+  usage_record [label="usage_record"];
+  consumable_category [label="consumable_category"];
+  consumable [label="consumable"];
+  stock_transaction [label="stock_transaction"];
+  stock_alert [label="stock_alert"];
+
+  sys_role -> sys_user [label="拥有角色", arrowtail=tee, arrowhead=crow];
+  sys_role -> sys_role_permission [label="配置", arrowtail=tee, arrowhead=crow];
+  sys_permission -> sys_role_permission [label="被授予", arrowtail=tee, arrowhead=crow];
+  department -> sys_user [label="所属", arrowtail=teeodot, arrowhead=crow];
+  department -> laboratory [label="所属", arrowtail=teeodot, arrowhead=crow];
+  laboratory -> equipment [label="存放", arrowtail=tee, arrowhead=crow];
+  sys_user -> reservation [label="提交(学生/教师)", arrowtail=tee, arrowhead=crow];
+  sys_user -> reservation [label="审核/取消/登记爽约", arrowtail=teeodot, arrowhead=crow];
+  equipment -> reservation [label="被预约", arrowtail=tee, arrowhead=crow];
+  reservation -> reservation_status_log [label="状态变化", arrowtail=tee, arrowhead=crow];
+  reservation -> usage_record [label="产生", arrowtail=tee, arrowhead=teeodot];
+  equipment -> usage_record [label="被使用", arrowtail=tee, arrowhead=crow];
+  sys_user -> usage_record [label="实际使用", arrowtail=tee, arrowhead=crow];
+  consumable_category -> consumable [label="分类", arrowtail=teeodot, arrowhead=crow];
+  consumable -> stock_transaction [label="发生变动", arrowtail=tee, arrowhead=crow];
+  sys_user -> stock_transaction [label="操作(管理员)", arrowtail=tee, arrowhead=crow];
+  sys_user -> stock_transaction [label="领用(出库)", arrowtail=teeodot, arrowhead=crow];
+  reservation -> stock_transaction [label="可选关联", arrowtail=teeodot, arrowhead=crow];
+  stock_transaction -> stock_transaction [label="冲销原流水", arrowtail=teeodot, arrowhead=teeodot];
+  consumable -> stock_alert [label="预警记录", arrowtail=tee, arrowhead=crow];
+}

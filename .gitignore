@@ -1,0 +1,4 @@
+.db-credentials
+frontend/node_modules/
+backend/target/
+frontend/dist/

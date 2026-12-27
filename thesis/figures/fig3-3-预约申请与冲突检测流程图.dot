@@ -1,0 +1,39 @@
+digraph G {
+
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.5"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, color="#444444"];
+
+  rankdir=TB;
+  B0 [label="开始", shape=ellipse, fillcolor="#e8e8e8"];
+  B1 [label="申请人提交：设备、日期、开始、结束、用途"];
+  B2 [label="角色是学生或教师？", shape=diamond, fillcolor="#fff8dc"];
+  E1 [label="拒绝：无权提交预约", fillcolor="#fbeaea"];
+  B3 [label="时间规则满足？\n结束>开始、开始>当前、30分钟粒度、\n0.5～4小时、08:00–22:00不跨天、14天内", shape=diamond, fillcolor="#fff8dc"];
+  E2 [label="拒绝：提示时间不符合规则", fillcolor="#fbeaea"];
+  B4 [label="设备存在且状态为可用？", shape=diamond, fillcolor="#fff8dc"];
+  E3 [label="拒绝：设备不可预约", fillcolor="#fbeaea"];
+  B5 [label="开启事务"];
+  B6 [label="锁定该设备记录（同一设备的提交串行执行）"];
+  B7 [label="查询该设备上状态属于\n待审核/已通过/使用中/已完成/爽约 的预约"];
+  B8 [label="存在 已有开始 < 新结束\n且 新开始 < 已有结束 的预约？", shape=diamond, fillcolor="#fff8dc"];
+  B9 [label="回滚事务"];
+  E4 [label="拒绝：该时段已被占用", fillcolor="#fbeaea"];
+  B10 [label="插入预约，状态=待审核"];
+  B11 [label="提交事务"];
+  B12 [label="提示提交成功，等待审核"];
+  B13 [label="结束", shape=ellipse, fillcolor="#e8e8e8"];
+  B0 -> B1 -> B2;
+  B2 -> E1 [label="否"];
+  B2 -> B3 [label="是"];
+  B3 -> E2 [label="否"];
+  B3 -> B4 [label="是"];
+  B4 -> E3 [label="否"];
+  B4 -> B5 [label="是"];
+  B5 -> B6 -> B7 -> B8;
+  B8 -> B9 [label="是"];
+  B9 -> E4;
+  B8 -> B10 [label="否（含首尾相接）"];
+  B10 -> B11 -> B12 -> B13;
+  E1 -> B13; E2 -> B13; E3 -> B13; E4 -> B13;
+}

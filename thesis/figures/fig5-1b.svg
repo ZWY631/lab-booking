@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1180" viewBox="0 0 2000 1180" font-family="Noto Sans CJK SC, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="60" y="40" width="360" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="240.0" y="95.0" text-anchor="middle" font-size="34" fill="#111">consumable_category</text>
+<rect x="760" y="40" width="280" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="900.0" y="95.0" text-anchor="middle" font-size="34" fill="#111">sys_user</text>
+<rect x="1560" y="40" width="300" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="1710.0" y="95.0" text-anchor="middle" font-size="34" fill="#111">equipment</text>
+<rect x="60" y="360" width="300" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="210.0" y="415.0" text-anchor="middle" font-size="34" fill="#111">consumable</text>
+<rect x="820" y="400" width="300" height="90" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="970.0" y="457.0" text-anchor="middle" font-size="34" fill="#111">reservation</text>
+<rect x="60" y="760" width="280" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="200.0" y="815.0" text-anchor="middle" font-size="34" fill="#111">stock_alert</text>
+<rect x="520" y="900" width="360" height="90" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="700.0" y="957.0" text-anchor="middle" font-size="34" fill="#111">stock_transaction</text>
+<rect x="1040" y="900" width="430" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="1255.0" y="955.0" text-anchor="middle" font-size="34" fill="#111">reservation_status_log</text>
+<rect x="1580" y="760" width="320" height="86" rx="6" fill="#f7f9fc" stroke="#2f528f" stroke-width="3"/>
+<text x="1740.0" y="815.0" text-anchor="middle" font-size="34" fill="#111">usage_record</text>
+<polyline points="240.0,126.0 210.0,360.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="238.21969957620487" cy="139.8863433056019" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="222.0443985828664" y1="155.9599128461521" x2="249.81708519407022" y2="159.52051369374234" stroke="#111" stroke-width="2.8"/>
+<circle cx="215.34090127138535" cy="318.3409700831943" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="213.30627221561952" y1="334.2110767181679" x2="224.87822497028776" y2="361.9074647397805" stroke="#111" stroke-width="2.8"/>
+<line x1="213.30627221561952" y1="334.2110767181679" x2="195.12177502971224" y2="358.0925352602195" stroke="#111" stroke-width="2.8"/>
+<line x1="213.30627221561952" y1="334.2110767181679" x2="210.0" y2="360" stroke="#111" stroke-width="2.8"/>
+<rect x="213.0" y="226" width="74.0" height="36" fill="white"/>
+<text x="250" y="255" text-anchor="middle" font-size="28" fill="#111">分类</text>
+<polyline points="170.0,446.0 180.0,760.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="156.3890662320626" y1="458.4395531256079" x2="184.37487766510884" y2="457.5482852455746" stroke="#111" stroke-width="2.8"/>
+<line x1="156.7710381806483" y1="470.4334723111991" x2="184.75684961369456" y2="469.5422044311658" stroke="#111" stroke-width="2.8"/>
+<circle cx="178.66309817995003" cy="718.0212828504307" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="179.17239411139764" y1="734.0131750978857" x2="194.99239898198906" y2="759.5225350642679" stroke="#111" stroke-width="2.8"/>
+<line x1="179.17239411139764" y1="734.0131750978857" x2="165.00760101801094" y2="760.4774649357321" stroke="#111" stroke-width="2.8"/>
+<line x1="179.17239411139764" y1="734.0131750978857" x2="180.0" y2="760" stroke="#111" stroke-width="2.8"/>
+<rect x="183.0" y="616" width="134.0" height="36" fill="white"/>
+<text x="250" y="645" text-anchor="middle" font-size="28" fill="#111">预警记录</text>
+<polyline points="360.0,419.0 430.0,419.0 430.0,945.0 520.0,945.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="372.0" y1="433.0" x2="372.0" y2="405.0" stroke="#111" stroke-width="2.8"/>
+<line x1="384.0" y1="433.0" x2="384.0" y2="405.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="478.0" cy="945.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="494.0" y1="945.0" x2="520.0" y2="930.0" stroke="#111" stroke-width="2.8"/>
+<line x1="494.0" y1="945.0" x2="520.0" y2="960.0" stroke="#111" stroke-width="2.8"/>
+<line x1="494.0" y1="945.0" x2="520" y2="945.0" stroke="#111" stroke-width="2.8"/>
+<rect x="363.0" y="676" width="134.0" height="36" fill="white"/>
+<text x="430" y="705" text-anchor="middle" font-size="28" fill="#111">发生变动</text>
+<polyline points="860.0,126.0 930.0,400.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="849.4059511913033" y1="141.09192266873083" x2="876.5346369257229" y2="134.1612365322003" stroke="#111" stroke-width="2.8"/>
+<line x1="852.3762452498164" y1="152.7185022691964" x2="879.504930984236" y2="145.78781613266585" stroke="#111" stroke-width="2.8"/>
+<circle cx="919.6039707952042" cy="359.30697139837054" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="923.5643628732216" y1="374.80907753232464" x2="944.5332245005819" y2="396.28713242685865" stroke="#111" stroke-width="2.8"/>
+<line x1="923.5643628732216" y1="374.80907753232464" x2="915.4667754994181" y2="403.71286757314135" stroke="#111" stroke-width="2.8"/>
+<line x1="923.5643628732216" y1="374.80907753232464" x2="930.0" y2="400" stroke="#111" stroke-width="2.8"/>
+<rect x="736.0" y="256" width="248.0" height="36" fill="white"/>
+<text x="860" y="285" text-anchor="middle" font-size="28" fill="#111">提交(学生/教师)</text>
+<polyline points="950.0,126.0 950.0,300.0 1030.0,300.0 1030.0,400.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950.0" cy="140.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="936.0" y1="158.0" x2="964.0" y2="158.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1030.0" cy="358.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1030.0" y1="374.0" x2="1045.0" y2="400.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1030.0" y1="374.0" x2="1015.0" y2="400.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1030.0" y1="374.0" x2="1030.0" y2="400" stroke="#111" stroke-width="2.8"/>
+<rect x="975.0" y="262" width="290.0" height="36" fill="white"/>
+<text x="1120" y="291" text-anchor="middle" font-size="28" fill="#111">审核/取消/登记爽约</text>
+<polyline points="1710.0,126.0 1710.0,330.0 1120.0,330.0 1120.0,435.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1696.0" y1="138.0" x2="1724.0" y2="138.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1696.0" y1="150.0" x2="1724.0" y2="150.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1120.0" cy="393.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1120.0" y1="409.0" x2="1135.0" y2="435.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1120.0" y1="409.0" x2="1105.0" y2="435.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1120.0" y1="409.0" x2="1120" y2="435.0" stroke="#111" stroke-width="2.8"/>
+<rect x="1658.0" y="294" width="104.0" height="36" fill="white"/>
+<text x="1710" y="323" text-anchor="middle" font-size="28" fill="#111">被预约</text>
+<polyline points="990.0,490.0 990.0,760.0 1255.0,760.0 1255.0,900.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="976.0" y1="502.0" x2="1004.0" y2="502.0" stroke="#111" stroke-width="2.8"/>
+<line x1="976.0" y1="514.0" x2="1004.0" y2="514.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1255.0" cy="858.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1255.0" y1="874.0" x2="1270.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1255.0" y1="874.0" x2="1240.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1255.0" y1="874.0" x2="1255.0" y2="900" stroke="#111" stroke-width="2.8"/>
+<rect x="1193.0" y="724" width="134.0" height="36" fill="white"/>
+<text x="1260" y="753" text-anchor="middle" font-size="28" fill="#111">状态变化</text>
+<polyline points="1120.0,482.0 1480.0,482.0 1480.0,803.0 1580.0,803.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1132.0" y1="496.0" x2="1132.0" y2="468.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1144.0" y1="496.0" x2="1144.0" y2="468.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1566.0" cy="803.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1548.0" y1="789.0" x2="1548.0" y2="817.0" stroke="#111" stroke-width="2.8"/>
+<rect x="1443.0" y="596" width="74.0" height="36" fill="white"/>
+<text x="1480" y="625" text-anchor="middle" font-size="28" fill="#111">产生</text>
+<polyline points="1860.0,83.0 1960.0,83.0 1960.0,803.0 1900.0,803.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1872.0" y1="97.0" x2="1872.0" y2="69.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1884.0" y1="97.0" x2="1884.0" y2="69.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1942.0" cy="803.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1926.0" y1="803.0" x2="1900.0" y2="818.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1926.0" y1="803.0" x2="1900.0" y2="788.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1926.0" y1="803.0" x2="1900" y2="803.0" stroke="#111" stroke-width="2.8"/>
+<rect x="1908.0" y="406" width="104.0" height="36" fill="white"/>
+<text x="1960" y="435" text-anchor="middle" font-size="28" fill="#111">被使用</text>
+<polyline points="1040.0,83.0 1400.0,83.0 1400.0,700.0 1740.0,700.0 1740.0,760.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1052.0" y1="97.0" x2="1052.0" y2="69.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1064.0" y1="97.0" x2="1064.0" y2="69.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="1740.0" cy="718.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="1740.0" y1="734.0" x2="1755.0" y2="760.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1740.0" y1="734.0" x2="1725.0" y2="760.0" stroke="#111" stroke-width="2.8"/>
+<line x1="1740.0" y1="734.0" x2="1740.0" y2="760" stroke="#111" stroke-width="2.8"/>
+<rect x="1333.0" y="496" width="134.0" height="36" fill="white"/>
+<text x="1400" y="525" text-anchor="middle" font-size="28" fill="#111">实际使用</text>
+<polyline points="760.0,93.0 560.0,93.0 560.0,900.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="748.0" y1="79.0" x2="748.0" y2="107.0" stroke="#111" stroke-width="2.8"/>
+<line x1="736.0" y1="79.0" x2="736.0" y2="107.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="560.0" cy="858.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="560.0" y1="874.0" x2="575.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="560.0" y1="874.0" x2="545.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="560.0" y1="874.0" x2="560" y2="900" stroke="#111" stroke-width="2.8"/>
+<rect x="520.0" y="226" width="200.0" height="36" fill="white"/>
+<text x="620" y="255" text-anchor="middle" font-size="28" fill="#111">操作(管理员)</text>
+<polyline points="790.0,126.0 790.0,820.0 700.0,820.0 700.0,900.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="790.0" cy="140.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="776.0" y1="158.0" x2="804.0" y2="158.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="700.0" cy="858.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="700.0" y1="874.0" x2="715.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="700.0" y1="874.0" x2="685.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="700.0" y1="874.0" x2="700" y2="900" stroke="#111" stroke-width="2.8"/>
+<rect x="615.0" y="776" width="170.0" height="36" fill="white"/>
+<text x="700" y="805" text-anchor="middle" font-size="28" fill="#111">领用(出库)</text>
+<polyline points="820.0,484.0 760.0,484.0 760.0,860.0 780.0,860.0 780.0,900.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806.0" cy="484.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="788.0" y1="470.0" x2="788.0" y2="498.0" stroke="#111" stroke-width="2.8"/>
+<circle cx="780.0" cy="858.0" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="780.0" y1="874.0" x2="795.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="780.0" y1="874.0" x2="765.0" y2="900.0" stroke="#111" stroke-width="2.8"/>
+<line x1="780.0" y1="874.0" x2="780.0" y2="900" stroke="#111" stroke-width="2.8"/>
+<rect x="693.0" y="676" width="134.0" height="36" fill="white"/>
+<text x="760" y="705" text-anchor="middle" font-size="28" fill="#111">可选关联</text>
+<polyline points="650.0,990.0 650.0,1045.0 760.0,1045.0 760.0,990.0" fill="none" stroke="#222" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650.0" cy="1004" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="636.0" y1="1022" x2="664.0" y2="1022" stroke="#111" stroke-width="2.8"/>
+<circle cx="760.0" cy="1004" r="8" fill="white" stroke="#111" stroke-width="2.8"/>
+<line x1="746.0" y1="1022" x2="774.0" y2="1022" stroke="#111" stroke-width="2.8"/>
+<rect x="628.0" y="1066" width="164.0" height="36" fill="white"/>
+<text x="710.0" y="1095" text-anchor="middle" font-size="28" fill="#111">冲销原流水</text>
+<text x="1180" y="1145" font-size="26" fill="#222">记号：双竖线表示恰好一个；圆圈加竖线表示零或一个；圆圈加鸦爪表示零或多个</text>
+</svg>

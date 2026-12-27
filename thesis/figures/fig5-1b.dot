@@ -1,0 +1,25 @@
+digraph B {
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", rankdir=LR, nodesep="0.55", ranksep="1.15", splines=true];
+  node [fontname="Noto Sans CJK SC", fontsize=28, shape=box, style="filled", fillcolor="#f7f9fc", color="#2f528f", penwidth=1.8, margin="0.26,0.16"];
+  edge [fontname="Noto Sans CJK SC", fontsize=22, color="#222222", dir=both, arrowsize=1.2];
+
+  consumable_category; consumable; stock_alert; stock_transaction;
+  sys_user; reservation; equipment;
+  reservation_status_log; usage_record;
+
+  consumable_category -> consumable [label="分类", arrowtail=teeodot, arrowhead=crowodot];
+  consumable -> stock_alert [label="预警记录", arrowtail=teetee, arrowhead=crowodot];
+  consumable -> stock_transaction [label="发生变动", arrowtail=teetee, arrowhead=crowodot];
+  sys_user -> stock_transaction [label="操作(管理员)", arrowtail=teetee, arrowhead=crowodot];
+  sys_user -> stock_transaction [label="领用(出库)", arrowtail=teeodot, arrowhead=crowodot];
+  reservation -> stock_transaction [label="可选关联", arrowtail=teeodot, arrowhead=crowodot];
+  stock_transaction -> stock_transaction [label="冲销原流水", arrowtail=teeodot, arrowhead=teeodot];
+  reservation -> reservation_status_log [label="状态变化", arrowtail=teetee, arrowhead=crowodot];
+  reservation -> usage_record [label="产生", arrowtail=teetee, arrowhead=teeodot];
+  equipment -> usage_record [label="被使用", arrowtail=teetee, arrowhead=crowodot];
+  sys_user -> usage_record [label="实际使用", arrowtail=teetee, arrowhead=crowodot];
+
+  { rank=same; consumable_category; sys_user; equipment; }
+  { rank=same; consumable; reservation; }
+  { rank=same; stock_alert; stock_transaction; reservation_status_log; usage_record; }
+}

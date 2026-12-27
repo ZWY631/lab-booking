@@ -1,0 +1,34 @@
+digraph G {
+
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.5"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, color="#444444"];
+
+  rankdir=TB;
+  compound=true;
+  subgraph cluster_c {
+    label="浏览器（B/S）"; fontsize=13; style="rounded"; color="#888888";
+    V1 [label="Vue 3 前端\n学生端 / 教师端 / 管理员端页面"];
+    V2 [label="路由守卫与菜单权限\n（只负责显示控制）"];
+    V3 [label="HTTP 请求封装\n携带登录凭证"];
+    V1 -> V2 -> V3;
+  }
+  subgraph cluster_s {
+    label="Spring Boot 3 后端"; fontsize=13; style="rounded"; color="#888888";
+    C1 [label="接口层 Controller\n参数校验"];
+    C2 [label="认证与权限拦截\n登录校验、角色校验、数据归属校验"];
+    C3 [label="业务层 Service\n预约、冲突检测、审核、使用登记、\n出入库、预警、统计（事务边界）"];
+    C4 [label="数据访问层 Mapper/Repository"];
+    C1 -> C2 -> C3 -> C4;
+  }
+  subgraph cluster_d {
+    label="MySQL 8"; fontsize=13; style="rounded"; color="#888888";
+    D1 [label="业务表"];
+    D2 [label="约束：唯一、非空、CHECK、外键等"];
+    D3 [label="事务与行锁"];
+    D1 -> D2 [style=dashed, arrowhead=none];
+    D1 -> D3 [style=dashed, arrowhead=none];
+  }
+  V3 -> C1 [label="HTTP/JSON"];
+  C4 -> D1 [label="SQL"];
+}

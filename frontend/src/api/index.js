@@ -1,0 +1,10 @@
+// 接口层统一出口。接口对接只改 src/api/ 下的文件。
+export * as authApi from './auth'
+export * as equipmentApi from './equipment'
+export * as reservationApi from './reservation'
+export * as usageApi from './usage'
+export * as consumableApi from './consumable'
+export * as stockApi from './stock'
+export * as statsApi from './stats'
+export * as userApi from './user'
+export { ApiError } from './errors'

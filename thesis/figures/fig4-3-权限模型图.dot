@@ -1,0 +1,18 @@
+digraph G {
+
+  graph [fontname="Noto Sans CJK SC", bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.5"];
+  node [fontname="Noto Sans CJK SC", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7fb", color="#3b5b8c", penwidth=1.2, margin="0.15,0.08"];
+  edge [fontname="Noto Sans CJK SC", fontsize=10, color="#444444"];
+
+  rankdir=LR;
+  U [label="用户", shape=ellipse, fillcolor="#fff4e0"];
+  R [label="角色\n学生 / 教师 / 实验室管理员"];
+  P [label="功能权限"];
+  DP [label="数据权限\n本人数据 / 全部数据"];
+  F [label="功能接口"];
+  U -> R [label="属于一个"];
+  R -> P [label="拥有"];
+  U -> DP [label="数据归属"];
+  P -> F;
+  DP -> F;
+}
